@@ -1,23 +1,47 @@
 [
   {
+    "slug": "vol-003",
     "label": "VOL. 003",
     "title": "Off-Radar Dispatch \u2014 Vol. 03",
     "subtitle": "12 tracks \u2022 Underground pick + indie, alt & folk finds",
     "cover": "posts/vol-003/cover.jpg",
+    "slides": [
+      "posts/vol-003/cover.jpg",
+      "posts/vol-003/card.jpg",
+      "posts/vol-003/grid_01.jpg",
+      "posts/vol-003/grid_02.jpg",
+      "posts/vol-003/grid_03.jpg"
+    ],
     "spotify_url": "https://open.spotify.com/playlist/6MZCLSvmu8EpDZNHb7aoj5"
   },
   {
+    "slug": "vol-002",
     "label": "VOL. 002",
     "title": "Off-Radar Dispatch \u2014 Vol. 02",
     "subtitle": "12 tracks \u2022 Underground pick + indie, alt & folk finds",
     "cover": "posts/vol-002/cover.jpg",
+    "slides": [
+      "posts/vol-002/cover.jpg",
+      "posts/vol-002/card.jpg",
+      "posts/vol-002/grid_01.jpg",
+      "posts/vol-002/grid_02.jpg",
+      "posts/vol-002/grid_03.jpg"
+    ],
     "spotify_url": "https://open.spotify.com/playlist/7pVgm1HmYrTkzqj6zvBenC"
   },
   {
+    "slug": "vol-001",
     "label": "VOL. 001",
     "title": "Off-Radar Dispatch - Vol. 01",
     "subtitle": "12 tracks \u2022 Underground pick + indie, alt & folk finds",
     "cover": "posts/vol-001/cover.jpg",
+    "slides": [
+      "posts/vol-001/cover.jpg",
+      "posts/vol-001/card.jpg",
+      "posts/vol-001/grid_01.jpg",
+      "posts/vol-001/grid_02.jpg",
+      "posts/vol-001/grid_03.jpg"
+    ],
     "spotify_url": "https://open.spotify.com/playlist/54XUYIGiQlqIh4Bv5QBvlC"
   }
 ]

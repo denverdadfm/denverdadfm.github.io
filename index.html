@@ -104,7 +104,7 @@
       <p class="subtitle">Off-Radar Dispatches &bull; 12-track indie, underground, and alt playlists from Denver, CO.</p>
       <div class="social-links">
         <a class="pill" href="https://www.instagram.com/denverdadfm/" target="_blank" rel="noopener">Instagram (@denverdadfm)</a>
-        <a class="pill" href="https://open.spotify.com/" target="_blank" rel="noopener">Spotify Profile</a>
+        <a class="pill" href="https://open.spotify.com/user/3165fncdi4dzwrb3bulmjnemuwxi" target="_blank" rel="noopener">Spotify Profile</a>
       </div>
     </div>
   </header>
@@ -133,22 +133,25 @@
           grid.innerHTML = '<p class="empty">No dispatches published yet.</p>';
           return;
         }
-        grid.innerHTML = items.map(item => `
+        grid.innerHTML = items.map(item => {
+          const detailUrl = `dispatch.html?vol=${encodeURIComponent(item.slug)}`;
+          return `
           <article class="card">
-            <a href="${item.cover}" target="_blank" rel="noopener">
+            <a href="${detailUrl}">
               <img src="${item.cover}" alt="${item.title} Cover" loading="lazy" />
             </a>
             <div class="card-body">
               <div class="card-meta">${item.label || ""}</div>
-              <h3 class="card-title">${item.title}</h3>
+              <h3 class="card-title"><a href="${detailUrl}" style="color:inherit;text-decoration:none">${item.title}</a></h3>
               <p class="card-desc">${item.subtitle || ""}</p>
               <div class="card-links">
-                ${item.spotify_url ? `<a href="${item.spotify_url}" target="_blank" rel="noopener">Listen on Spotify &rarr;</a>` : ""}
-                <a href="${item.cover}" target="_blank" rel="noopener">View Cover</a>
+                <a href="${detailUrl}">View Dispatch &rarr;</a>
+                ${item.spotify_url ? `<a href="${item.spotify_url}" target="_blank" rel="noopener">Spotify</a>` : ""}
               </div>
             </div>
           </article>
-        `).join("");
+        `;
+        }).join("");
       } catch (err) {
         grid.innerHTML = '<p class="empty">Dispatches coming soon.</p>';
       }
