@@ -1,9 +1,11 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dispatch — Denver Dad FM</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
+  <title>Dispatch â€” Denver Dad FM</title>
   <style>
     :root {
       --bg: #121212;
@@ -159,7 +161,7 @@
           return;
         }
 
-        document.title = `${item.title} — Denver Dad FM`;
+        document.title = `${item.title} â€” Denver Dad FM`;
 
         headerEl.innerHTML = `
           <div class="meta">${item.label || ""}</div>
@@ -174,7 +176,7 @@
         const slides = item.slides && item.slides.length ? item.slides : [item.cover];
         stackEl.innerHTML = slides.map((src, idx) => `
           <figure class="slide-item" style="margin:0">
-            <img src="${src}" alt="${item.title} — Slide ${idx + 1}" loading="${idx === 0 ? "eager" : "lazy"}" />
+            <img src="${src}" alt="${item.title} â€” Slide ${idx + 1}" loading="${idx === 0 ? "eager" : "lazy"}" />
             <figcaption class="slide-caption">
               <span>${SLIDE_LABELS[idx] || `Slide 0${idx + 1}`}</span>
               <a href="${src}" target="_blank" rel="noopener" style="color:var(--muted);text-decoration:none">Full size &nearr;</a>
