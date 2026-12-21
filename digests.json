@@ -1,5 +1,20 @@
 [
   {
+    "slug": "vol-004",
+    "label": "VOL. 004",
+    "title": "Off-Radar Dispatch \u2014 Vol. 04",
+    "subtitle": "12 tracks \u2022 Underground pick + indie, alt & folk finds",
+    "cover": "posts/vol-004/cover.jpg",
+    "slides": [
+      "posts/vol-004/cover.jpg",
+      "posts/vol-004/card.jpg",
+      "posts/vol-004/grid_01.jpg",
+      "posts/vol-004/grid_02.jpg",
+      "posts/vol-004/grid_03.jpg"
+    ],
+    "spotify_url": "https://open.spotify.com/playlist/6VInPQN3RYcvNoPmFgpr4i"
+  },
+  {
     "slug": "vol-003",
     "label": "VOL. 003",
     "title": "Off-Radar Dispatch \u2014 Vol. 03",
